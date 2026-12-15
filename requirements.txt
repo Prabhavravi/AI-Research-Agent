@@ -1,0 +1,7 @@
+python-dotenv
+pydantic>=2
+tavily-python
+langchain-google-genai
+langgraph
+streamlit
+
